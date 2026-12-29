@@ -11,7 +11,6 @@ I write flight software and embedded C++. I interned at True Anomaly in summer 2
 - [serial_library](https://github.com/quincysorrentino/serial_library): C++ packet library for serial links, with COBS framing, CRC-8 and a frame reader that recovers after corrupt data. In progress; serial port I/O is next.
 - [MPU6050-Driver](https://github.com/quincysorrentino/MPU6050-Driver): C++ driver for a 6-axis IMU over I2C on Linux. The bus sits behind an interface, so the unit tests run without hardware.
 - [GPS-Data-Logger-Project](https://github.com/quincysorrentino/GPS-Data-Logger-Project): Raspberry Pi GPS logger with async serial I/O (Boost.Asio), an NMEA 0183 parser and a live map dashboard.
-- [ring_buffer](https://github.com/quincysorrentino/ring_buffer): Small fixed-capacity ring buffer template in C++20, tested with GoogleTest.
 
 **Robotics and perception**
 
