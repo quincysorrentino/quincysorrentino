@@ -3,7 +3,6 @@
 I write flight software and embedded C++. I interned at True Anomaly in summer 2026 and return full-time in summer 2027 as a Flight Software Engineer. Until then, I'm finishing a CS degree (Honors) at the University of Wisconsin–Madison.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/quincy-sorrentino/)
-[![Email qsorrentino@wisc.edu](https://img.shields.io/badge/Email-C5050C?style=flat-square)](mailto:qsorrentino@wisc.edu)
 
 ## Projects
 
